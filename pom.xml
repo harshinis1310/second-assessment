@@ -14,7 +14,7 @@
     <properties>
         <maven.compiler.release>17</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <sonar.projectKey>second-assessment</sonar.projectKey>
+        <sonar.projectKey>Second-Assessment</sonar.projectKey>
         <sonar.projectName>Second Assessment</sonar.projectName>
         <sonar.host.url>http://localhost:9000</sonar.host.url>
     </properties>
